@@ -1,0 +1,12 @@
+<wearwidget-provider
+    description="@string/agenda_description"
+    icon="@drawable/ic_agenda"
+    label="@string/agenda_label"
+    preferredType="@integer/glance_wear_container_type_large">
+    <container
+        previewImage="@drawable/ic_agenda"
+        type="@integer/glance_wear_container_type_small" />
+    <container
+        previewImage="@drawable/ic_agenda"
+        type="@integer/glance_wear_container_type_large" />
+</wearwidget-provider>

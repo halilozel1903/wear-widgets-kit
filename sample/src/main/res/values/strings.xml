@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wear Widgets</string>
+    <string name="steps_label">Steps</string>
+    <string name="steps_description">Steps toward the daily goal</string>
+    <string name="reading_label">Reading</string>
+    <string name="reading_description">Reading time this week</string>
+    <string name="temperature_label">Temperature</string>
+    <string name="temperature_description">Temperature today</string>
+    <string name="agenda_label">Agenda</string>
+    <string name="agenda_description">Next events</string>
+    <string name="water_label">Water</string>
+    <string name="water_description">Glasses of water today</string>
+</resources>

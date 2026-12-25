@@ -1,0 +1,12 @@
+<wearwidget-provider
+    description="@string/reading_description"
+    icon="@drawable/ic_reading"
+    label="@string/reading_label"
+    preferredType="@integer/glance_wear_container_type_large">
+    <container
+        previewImage="@drawable/ic_reading"
+        type="@integer/glance_wear_container_type_small" />
+    <container
+        previewImage="@drawable/ic_reading"
+        type="@integer/glance_wear_container_type_large" />
+</wearwidget-provider>

@@ -1,0 +1,12 @@
+<wearwidget-provider
+    description="@string/temperature_description"
+    icon="@drawable/ic_temperature"
+    label="@string/temperature_label"
+    preferredType="@integer/glance_wear_container_type_large">
+    <container
+        previewImage="@drawable/ic_temperature"
+        type="@integer/glance_wear_container_type_small" />
+    <container
+        previewImage="@drawable/ic_temperature"
+        type="@integer/glance_wear_container_type_large" />
+</wearwidget-provider>

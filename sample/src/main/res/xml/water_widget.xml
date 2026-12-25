@@ -1,0 +1,12 @@
+<wearwidget-provider
+    description="@string/water_description"
+    icon="@drawable/ic_water"
+    label="@string/water_label"
+    preferredType="@integer/glance_wear_container_type_large">
+    <container
+        previewImage="@drawable/ic_water"
+        type="@integer/glance_wear_container_type_small" />
+    <container
+        previewImage="@drawable/ic_water"
+        type="@integer/glance_wear_container_type_large" />
+</wearwidget-provider>
